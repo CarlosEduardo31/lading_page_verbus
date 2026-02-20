@@ -1,9 +1,17 @@
-import { useState, useRef, useEffect } from 'react';
-import { Link, Outlet, useLocation } from 'react-router';
-import { Facebook, Instagram, Linkedin, Phone, Mail, MapPin, ChevronDown } from 'lucide-react';
-import { ScrollToTop } from './ScrollToTop';
-import { WhatsAppButton } from './WhatsAppButton';
-import { ImageWithFallback } from './figma/ImageWithFallback';
+import { useState, useRef, useEffect } from "react";
+import { Link, Outlet, useLocation } from "react-router";
+import {
+  Facebook,
+  Instagram,
+  Linkedin,
+  Phone,
+  Mail,
+  MapPin,
+  ChevronDown,
+} from "lucide-react";
+import { ScrollToTop } from "./ScrollToTop";
+import { WhatsAppButton } from "./WhatsAppButton";
+import { ImageWithFallback } from "./figma/ImageWithFallback";
 
 export function Layout() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -26,13 +34,16 @@ export function Layout() {
     setDropdownOutrosOpen(!dropdownOutrosOpen);
   };
 
-  const handleHashNavigation = (e: React.MouseEvent<HTMLAnchorElement>, hash: string) => {
+  const handleHashNavigation = (
+    e: React.MouseEvent<HTMLAnchorElement>,
+    hash: string,
+  ) => {
     // Se já estamos na home, fazer scroll suave
-    if (location.pathname === '/') {
+    if (location.pathname === "/") {
       e.preventDefault();
       const element = document.querySelector(hash);
       if (element) {
-        element.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        element.scrollIntoView({ behavior: "smooth", block: "start" });
       }
       closeMenu();
     } else {
@@ -42,7 +53,7 @@ export function Layout() {
       setTimeout(() => {
         const element = document.querySelector(hash);
         if (element) {
-          element.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          element.scrollIntoView({ behavior: "smooth", block: "start" });
         }
       }, 100);
     }
@@ -51,13 +62,16 @@ export function Layout() {
   // Fechar dropdown ao clicar fora
   useEffect(() => {
     const handleClickOutside = (event: MouseEvent) => {
-      if (dropdownOutrosRef.current && !dropdownOutrosRef.current.contains(event.target as Node)) {
+      if (
+        dropdownOutrosRef.current &&
+        !dropdownOutrosRef.current.contains(event.target as Node)
+      ) {
         setDropdownOutrosOpen(false);
       }
     };
 
-    document.addEventListener('mousedown', handleClickOutside);
-    return () => document.removeEventListener('mousedown', handleClickOutside);
+    document.addEventListener("mousedown", handleClickOutside);
+    return () => document.removeEventListener("mousedown", handleClickOutside);
   }, []);
 
   return (
@@ -66,25 +80,25 @@ export function Layout() {
       <header className="header">
         <nav className="nav-container">
           <Link to="/" className="logo" onClick={closeMenu}>
-            <ImageWithFallback 
+            <ImageWithFallback
               src="https://institutoverbus.com.br/wp-content/uploads/2020/06/verbus-site.png"
               alt="Instituto Verbus"
-              style={{ 
-                height: '60px',
-                width: 'auto'
+              style={{
+                height: "60px",
+                width: "auto",
               }}
             />
           </Link>
-          
-          <button 
-            className="mobile-menu-btn" 
+
+          <button
+            className="mobile-menu-btn"
             onClick={toggleMenu}
             aria-label="Toggle menu"
           >
-            {menuOpen ? '✕' : '☰'}
+            {menuOpen ? "✕" : "☰"}
           </button>
 
-          <ul className={`nav-menu ${menuOpen ? 'active' : ''}`}>
+          <ul className={`nav-menu ${menuOpen ? "active" : ""}`}>
             <li>
               <Link to="/" className="nav-link" onClick={closeMenu}>
                 Página Inicial
@@ -99,19 +113,29 @@ export function Layout() {
               <span className="nav-link" onClick={toggleDropdownOutros}>
                 Outros Serviços <ChevronDown size={16} />
               </span>
-              <ul className={`dropdown-menu ${dropdownOutrosOpen ? 'active' : ''}`}>
+              <ul
+                className={`dropdown-menu ${dropdownOutrosOpen ? "active" : ""}`}
+              >
                 <li>
                   <Link to="/cursos" className="nav-link" onClick={closeMenu}>
                     Cursos
                   </Link>
                 </li>
                 <li>
-                  <Link to="/palestras" className="nav-link" onClick={closeMenu}>
+                  <Link
+                    to="/palestras"
+                    className="nav-link"
+                    onClick={closeMenu}
+                  >
                     Palestras
                   </Link>
                 </li>
                 <li>
-                  <Link to="/workshops" className="nav-link" onClick={closeMenu}>
+                  <Link
+                    to="/workshops"
+                    className="nav-link"
+                    onClick={closeMenu}
+                  >
                     Workshops
                   </Link>
                 </li>
@@ -141,39 +165,88 @@ export function Layout() {
         <div className="container">
           <div className="footer-content">
             <div className="footer-section">
-              <ImageWithFallback 
+              <ImageWithFallback
                 src="https://institutoverbus.com.br/wp-content/uploads/2020/06/verbus-site.png"
                 alt="Instituto Verbus"
-                style={{ 
-                  maxWidth: '180px', 
-                  height: 'auto',
-                  marginBottom: '1rem'
+                style={{
+                  maxWidth: "180px",
+                  height: "auto",
+                  marginBottom: "1rem",
                 }}
               />
               <p>Transformando competências em habilidades</p>
               <div className="social-links">
-                <a href="https://www.facebook.com/institutoverbus/" target="_blank" rel="noopener noreferrer" className="social-link" aria-label="Facebook">
+                <a
+                  href="https://www.facebook.com/institutoverbus/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="social-link"
+                  aria-label="Facebook"
+                >
                   <Facebook size={20} />
                 </a>
-                <a href="https://www.instagram.com/institutoverbus/" target="_blank" rel="noopener noreferrer" className="social-link" aria-label="Instagram">
+                <a
+                  href="https://www.instagram.com/institutoverbus/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="social-link"
+                  aria-label="Instagram"
+                >
                   <Instagram size={20} />
                 </a>
-                <a href="https://br.linkedin.com/in/instituto-verbus-b46590183" target="_blank" rel="noopener noreferrer" className="social-link" aria-label="LinkedIn">
+                <a
+                  href="https://br.linkedin.com/in/instituto-verbus-b46590183"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="social-link"
+                  aria-label="LinkedIn"
+                >
                   <Linkedin size={20} />
                 </a>
               </div>
             </div>
 
+            {/* <div className="footer-section">
+              <h3>Programas</h3>
+              <Link to="/programas/ats">Atesteme</Link>
+              <Link to="/programas/proeb">PROSAEB</Link>
+              <Link to="/programas/cidade-mais-segura">
+                Município mais Seguro
+              </Link>
+            </div> */}
+
             <div className="footer-section">
               <h3>Programas</h3>
-              <Link to="/programas/ats">Programa Atesteme</Link>
-              <Link to="/programas/proeb">Programa PROSAEB</Link>
-              <Link to="/programas/cidade-mais-segura">Programa Município mais Seguro</Link>
+
+              <a
+                href="https://atesteme.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Atesteme
+              </a>
+
+              <a
+                href="https://prosaeb.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                PROSAEB
+              </a>
+
+              <a
+                href="https://institutoverbus.com.br/programas/maisseguranca"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Município mais Seguro
+              </a>
             </div>
 
             <div className="footer-section">
               <h3>Links Rápidos</h3>
               <Link to="/">Página Inicial</Link>
+              <Link to="/programas">Programas</Link>
               <Link to="/#servicos">Nossos Serviços</Link>
               <Link to="/quem-somos">Quem Somos</Link>
               <Link to="/contato">Contato</Link>
@@ -181,9 +254,18 @@ export function Layout() {
 
             <div className="footer-section">
               <h3>Contato</h3>
-              <p><Phone size={16} className="icon" /> (81) 99699-5050</p>
-              <p><Mail size={16} className="icon" /> atendimento@institutoverbus.com</p>
-              <p><MapPin size={16} className="icon" /> Rua do Sossego, 706<br />Santo Amaro — Recife/PE</p>
+              <p>
+                <Phone size={16} className="icon" /> (81) 99699-5050
+              </p>
+              <p>
+                <Mail size={16} className="icon" />{" "}
+                atendimento@institutoverbus.com
+              </p>
+              <p>
+                <MapPin size={16} className="icon" /> Rua do Sossego, 706
+                <br />
+                Santo Amaro — Recife/PE
+              </p>
             </div>
           </div>
 

@@ -28,7 +28,7 @@ export function Home() {
           modules={[Navigation, Pagination, Autoplay]}
           navigation
           pagination={{ clickable: true }}
-          autoplay={{ delay: 900000, disableOnInteraction: false }}
+          autoplay={{ delay: 5000, disableOnInteraction: false }}
           loop={true}
           className="swiper-container"
         >
@@ -217,7 +217,7 @@ export function Home() {
                       </p>
                       <div style={{ textAlign: "left" }}>
                         <a
-                          href="http://institutoverbus.com.br/wp-content/uploads/2026/01/0.png"
+                          href="https://institutoverbus.com.br/programas/maisseguranca"
                           target="_blank"
                           rel="noopener noreferrer"
                           className="btn"

@@ -1,12 +1,15 @@
-import { Link } from 'react-router';
-import { Target, BookOpen, Shield } from 'lucide-react';
-import { ScrollAnimation } from '../components/ScrollAnimation';
+import { Link } from "react-router";
+import { Target, BookOpen, Shield } from "lucide-react";
+import { ScrollAnimation } from "../components/ScrollAnimation";
+import prosaebImage from "../../assets/programas/prosaeb.png";
+import atestemeImage from "../../assets/programas/atesteme.jpeg";
+import imgMunicipio from "../../assets/programas/municipio_mais_seguro.png";
 
 export function Programas() {
   return (
     <div>
       {/* Hero Section */}
-      <section className="section" style={{ paddingTop: '4rem' }}>
+      <section className="section" style={{ paddingTop: "4rem" }}>
         <div className="container">
           <ScrollAnimation variant="fade-in">
             <h1 className="section-title">Programas</h1>
@@ -23,60 +26,89 @@ export function Programas() {
       <section className="section" style={{ paddingTop: 0 }}>
         <div className="container">
           <div className="programa-detail">
-            <div className="cards-grid" style={{ marginBottom: '3rem' }}>
+            <div className="cards-grid" style={{ marginBottom: "3rem" }}>
               {/* Programa 1 - Atesteme */}
               <ScrollAnimation variant="fade-in-up" delay={0.1} duration={0.7}>
-                <div className="card" style={{ padding: 0, overflow: 'hidden', height: '100%' }}>
-                  <div style={{ 
-                    width: '100%', 
-                    height: '240px', 
-                    position: 'relative',
-                    overflow: 'hidden'
-                  }}>
-                    <img 
-                      src="https://images.unsplash.com/photo-1565665634648-1a036f3a5688?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxicmlnaHQlMjBzdHVkZW50cyUyMHN0dWR5aW5nJTIwdGVjaG5vbG9neSUyMGNvbG9yZnVsfGVufDF8fHx8MTc3MDk4NzUyM3ww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
+                <div
+                  className="card"
+                  style={{ padding: 0, overflow: "hidden", height: "100%" }}
+                >
+                  <div
+                    style={{
+                      width: "100%",
+                      height: "240px",
+                      position: "relative",
+                      overflow: "hidden",
+                    }}
+                  >
+                    <img
+                      src={atestemeImage}
                       alt="Programa Atesteme"
-                      style={{ width: '100%', height: '100%', objectFit: 'cover' }}
+                      style={{
+                        width: "100%",
+                        height: "100%",
+                        objectFit: "cover",
+                      }}
                     />
-                    <div style={{
-                      position: 'absolute',
-                      top: '1rem',
-                      left: '1rem',
-                      background: 'var(--accent)',
-                      color: 'white',
-                      padding: '0.4rem 1rem',
-                      borderRadius: '6px',
-                      fontSize: '0.85rem',
-                      fontWeight: '600',
-                      boxShadow: '0 2px 8px rgba(96, 165, 250, 0.3)'
-                    }}>
+                    <div
+                      style={{
+                        position: "absolute",
+                        top: "1rem",
+                        left: "1rem",
+                        background: "var(--accent)",
+                        color: "white",
+                        padding: "0.4rem 1rem",
+                        borderRadius: "6px",
+                        fontSize: "0.85rem",
+                        fontWeight: "600",
+                        boxShadow: "0 2px 8px rgba(96, 165, 250, 0.3)",
+                      }}
+                    >
                       Educacional
                     </div>
                   </div>
-                  <div style={{ padding: '1.5rem' }}>
-                    <div style={{ 
-                      display: 'flex', 
-                      alignItems: 'center', 
-                      gap: '0.5rem',
-                      marginBottom: '1rem'
-                    }}>
-                      <Target size={28} style={{ color: 'var(--accent)' }} />
-                      <h3 style={{ fontSize: '1.5rem', margin: 0, color: 'var(--text-primary)' }}>
-                        Programa Atesteme
+                  <div style={{ padding: "1.5rem" }}>
+                    <div
+                      style={{
+                        display: "flex",
+                        alignItems: "center",
+                        gap: "0.5rem",
+                        marginBottom: "1rem",
+                      }}
+                    >
+                      <Target size={28} style={{ color: "var(--accent)" }} />
+                      <h3
+                        style={{
+                          fontSize: "1.5rem",
+                          margin: 0,
+                          color: "var(--text-primary)",
+                        }}
+                      >
+                        Atesteme
                       </h3>
                     </div>
-                    <p style={{ color: 'var(--text-secondary)', lineHeight: '1.6', marginBottom: '1.5rem' }}>
-                      Plataforma gamificada de desenvolvimento de competências. Os estudantes realizam missões, acumulam conquistas e sobem de nível enquanto desenvolvem habilidades essenciais para o século XXI através de uma experiência envolvente e motivadora.
+                    <p
+                      style={{
+                        color: "var(--text-secondary)",
+                        lineHeight: "1.6",
+                        marginBottom: "1.5rem",
+                      }}
+                    >
+                      Plataforma gamificada de desenvolvimento de competências.
+                      Os estudantes realizam missões, acumulam conquistas e
+                      sobem de nível enquanto desenvolvem habilidades essenciais
+                      para o século XXI através de uma experiência envolvente e
+                      motivadora.
                     </p>
-                    <a 
-                      href="https://atesteme.com/" 
+                    <a
+                      href="https://atesteme.com/"
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="btn" 
-                      style={{ 
-                        width: '100%', 
-                        display: 'block', 
-                        textAlign: 'center'
+                      className="btn"
+                      style={{
+                        width: "100%",
+                        display: "block",
+                        textAlign: "center",
                       }}
                     >
                       Saiba mais →
@@ -87,57 +119,86 @@ export function Programas() {
 
               {/* Programa 2 - PROSAEB */}
               <ScrollAnimation variant="fade-in-up" delay={0.2} duration={0.7}>
-                <div className="card" style={{ padding: 0, overflow: 'hidden', height: '100%' }}>
-                  <div style={{ 
-                    width: '100%', 
-                    height: '240px', 
-                    position: 'relative',
-                    overflow: 'hidden'
-                  }}>
-                    <img 
-                      src="https://images.unsplash.com/photo-1758685733633-a12889098460?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBjbGFzc3Jvb20lMjBicmlnaHQlMjBsZWFybmluZyUyMGVkdWNhdGlvbnxlbnwxfHx8fDE3NzA5ODc1MjN8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
+                <div
+                  className="card"
+                  style={{ padding: 0, overflow: "hidden", height: "100%" }}
+                >
+                  <div
+                    style={{
+                      width: "100%",
+                      height: "240px",
+                      position: "relative",
+                      overflow: "hidden",
+                    }}
+                  >
+                    <img
+                      src={prosaebImage}
                       alt="Programa PROSAEB"
-                      style={{ width: '100%', height: '100%', objectFit: 'cover' }}
+                      style={{
+                        width: "100%",
+                        height: "100%",
+                        objectFit: "cover",
+                      }}
                     />
-                    <div style={{
-                      position: 'absolute',
-                      top: '1rem',
-                      left: '1rem',
-                      background: 'var(--accent)',
-                      color: 'white',
-                      padding: '0.4rem 1rem',
-                      borderRadius: '6px',
-                      fontSize: '0.85rem',
-                      fontWeight: '600',
-                      boxShadow: '0 2px 8px rgba(96, 165, 250, 0.3)'
-                    }}>
+                    <div
+                      style={{
+                        position: "absolute",
+                        top: "1rem",
+                        left: "1rem",
+                        background: "var(--accent)",
+                        color: "white",
+                        padding: "0.4rem 1rem",
+                        borderRadius: "6px",
+                        fontSize: "0.85rem",
+                        fontWeight: "600",
+                        boxShadow: "0 2px 8px rgba(96, 165, 250, 0.3)",
+                      }}
+                    >
                       Educacional
                     </div>
                   </div>
-                  <div style={{ padding: '1.5rem' }}>
-                    <div style={{ 
-                      display: 'flex', 
-                      alignItems: 'center', 
-                      gap: '0.5rem',
-                      marginBottom: '1rem'
-                    }}>
-                      <BookOpen size={28} style={{ color: 'var(--accent)' }} />
-                      <h3 style={{ fontSize: '1.5rem', margin: 0, color: 'var(--text-primary)' }}>
-                        Programa PROSAEB
+                  <div style={{ padding: "1.5rem" }}>
+                    <div
+                      style={{
+                        display: "flex",
+                        alignItems: "center",
+                        gap: "0.5rem",
+                        marginBottom: "1rem",
+                      }}
+                    >
+                      <BookOpen size={28} style={{ color: "var(--accent)" }} />
+                      <h3
+                        style={{
+                          fontSize: "1.5rem",
+                          margin: 0,
+                          color: "var(--text-primary)",
+                        }}
+                      >
+                        PROSAEB
                       </h3>
                     </div>
-                    <p style={{ color: 'var(--text-secondary)', lineHeight: '1.6', marginBottom: '1.5rem' }}>
-                      Ferramenta completa de simulados e gestão de desempenho escolar. Oferece avaliações diagnósticas alinhadas às matrizes de referência, análise detalhada de resultados e relatórios gerenciais para apoiar a tomada de decisão pedagógica baseada em dados.
+                    <p
+                      style={{
+                        color: "var(--text-secondary)",
+                        lineHeight: "1.6",
+                        marginBottom: "1.5rem",
+                      }}
+                    >
+                      Ferramenta completa de simulados e gestão de desempenho
+                      escolar. Oferece avaliações diagnósticas alinhadas às
+                      matrizes de referência, análise detalhada de resultados e
+                      relatórios gerenciais para apoiar a tomada de decisão
+                      pedagógica baseada em dados.
                     </p>
-                    <a 
-                      href="https://prosaeb.com/" 
+                    <a
+                      href="https://prosaeb.com/"
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="btn" 
-                      style={{ 
-                        width: '100%', 
-                        display: 'block', 
-                        textAlign: 'center'
+                      className="btn"
+                      style={{
+                        width: "100%",
+                        display: "block",
+                        textAlign: "center",
                       }}
                     >
                       Saiba mais →
@@ -148,57 +209,86 @@ export function Programas() {
 
               {/* Programa 3 - Município mais Seguro */}
               <ScrollAnimation variant="fade-in-up" delay={0.3} duration={0.7}>
-                <div className="card" style={{ padding: 0, overflow: 'hidden', height: '100%' }}>
-                  <div style={{ 
-                    width: '100%', 
-                    height: '240px', 
-                    position: 'relative',
-                    overflow: 'hidden'
-                  }}>
-                    <img 
-                      src="https://images.unsplash.com/photo-1761530053730-57e9238796c3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxicmlnaHQlMjBjaXR5JTIwc2FmZXR5JTIwc2VjdXJpdHklMjBkYXlsaWdodHxlbnwxfHx8fDE3NzA5ODc1MjN8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
+                <div
+                  className="card"
+                  style={{ padding: 0, overflow: "hidden", height: "100%" }}
+                >
+                  <div
+                    style={{
+                      width: "100%",
+                      height: "240px",
+                      position: "relative",
+                      overflow: "hidden",
+                    }}
+                  >
+                    <img
+                      src={imgMunicipio}
                       alt="Programa Município mais Seguro"
-                      style={{ width: '100%', height: '100%', objectFit: 'cover' }}
+                      style={{
+                        width: "100%",
+                        height: "100%",
+                        objectFit: "cover",
+                      }}
                     />
-                    <div style={{
-                      position: 'absolute',
-                      top: '1rem',
-                      left: '1rem',
-                      background: 'var(--accent)',
-                      color: 'white',
-                      padding: '0.4rem 1rem',
-                      borderRadius: '6px',
-                      fontSize: '0.85rem',
-                      fontWeight: '600',
-                      boxShadow: '0 2px 8px rgba(96, 165, 250, 0.3)'
-                    }}>
+                    <div
+                      style={{
+                        position: "absolute",
+                        top: "1rem",
+                        left: "1rem",
+                        background: "var(--accent)",
+                        color: "white",
+                        padding: "0.4rem 1rem",
+                        borderRadius: "6px",
+                        fontSize: "0.85rem",
+                        fontWeight: "600",
+                        boxShadow: "0 2px 8px rgba(96, 165, 250, 0.3)",
+                      }}
+                    >
                       Segurança Pública
                     </div>
                   </div>
-                  <div style={{ padding: '1.5rem' }}>
-                    <div style={{ 
-                      display: 'flex', 
-                      alignItems: 'center', 
-                      gap: '0.5rem',
-                      marginBottom: '1rem'
-                    }}>
-                      <Shield size={28} style={{ color: 'var(--accent)' }} />
-                      <h3 style={{ fontSize: '1.5rem', margin: 0, color: 'var(--text-primary)' }}>
-                        Programa Município mais Seguro
+                  <div style={{ padding: "1.5rem" }}>
+                    <div
+                      style={{
+                        display: "flex",
+                        alignItems: "center",
+                        gap: "0.5rem",
+                        marginBottom: "1rem",
+                      }}
+                    >
+                      <Shield size={28} style={{ color: "var(--accent)" }} />
+                      <h3
+                        style={{
+                          fontSize: "1.5rem",
+                          margin: 0,
+                          color: "var(--text-primary)",
+                        }}
+                      >
+                        Município mais Seguro
                       </h3>
                     </div>
-                    <p style={{ color: 'var(--text-secondary)', lineHeight: '1.6', marginBottom: '1.5rem' }}>
-                      Assessoria técnica especializada em Segurança Pública com base na Lei 13.675/2018 (SUSP). Apoiamos municípios na elaboração, implementação e monitoramento de políticas públicas de segurança integradas, efetivas e alinhadas às melhores práticas nacionais.
+                    <p
+                      style={{
+                        color: "var(--text-secondary)",
+                        lineHeight: "1.6",
+                        marginBottom: "1.5rem",
+                      }}
+                    >
+                      Assessoria técnica especializada em Segurança Pública com
+                      base na Lei 13.675/2018 (SUSP). Apoiamos municípios na
+                      elaboração, implementação e monitoramento de políticas
+                      públicas de segurança integradas, efetivas e alinhadas às
+                      melhores práticas nacionais.
                     </p>
-                    <a 
-                      href="https://institutoverbus.com.br/programas/maisseguranca" 
+                    <a
+                      href="https://institutoverbus.com.br/programas/maisseguranca"
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="btn" 
-                      style={{ 
-                        width: '100%', 
-                        display: 'block', 
-                        textAlign: 'center'
+                      className="btn"
+                      style={{
+                        width: "100%",
+                        display: "block",
+                        textAlign: "center",
                       }}
                     >
                       Saiba mais →
@@ -209,33 +299,46 @@ export function Programas() {
             </div>
 
             {/* CTA Final */}
-            <div style={{ 
-              textAlign: 'center', 
-              marginTop: '3rem', 
-              padding: '2.5rem', 
-              backgroundColor: 'var(--bg-card)', 
-              borderRadius: '12px',
-              border: '2px solid var(--accent)'
-            }}>
-              <h3 style={{ marginBottom: '1rem', fontSize: '1.8rem' }}>
+            <div
+              style={{
+                textAlign: "center",
+                marginTop: "3rem",
+                padding: "2.5rem",
+                backgroundColor: "var(--bg-card)",
+                borderRadius: "12px",
+                border: "2px solid var(--accent)",
+              }}
+            >
+              <h3 style={{ marginBottom: "1rem", fontSize: "1.8rem" }}>
                 Quer saber mais sobre nossos programas?
               </h3>
-              <p style={{ marginBottom: '2rem', color: 'var(--text-secondary)', fontSize: '1.1rem', maxWidth: '700px', margin: '0 auto 2rem' }}>
-                Entre em contato conosco para conhecer melhor nossos programas e descobrir como podemos 
-                ajudar sua instituição a alcançar resultados excepcionais.
+              <p
+                style={{
+                  marginBottom: "2rem",
+                  color: "var(--text-secondary)",
+                  fontSize: "1.1rem",
+                  maxWidth: "700px",
+                  margin: "0 auto 2rem",
+                }}
+              >
+                Entre em contato conosco para conhecer melhor nossos programas e
+                descobrir como podemos ajudar sua instituição a alcançar
+                resultados excepcionais.
               </p>
-              <div style={{
-                display: 'flex',
-                flexDirection: 'column',
-                alignItems: 'center',
-                gap: '1rem'
-              }}>
-                <a 
-                  href="https://wa.me/5581996995050?text=Olá! Gostaria de conhecer os programas do Instituto Verbus" 
-                  target="_blank" 
-                  rel="noopener noreferrer" 
+              <div
+                style={{
+                  display: "flex",
+                  flexDirection: "column",
+                  alignItems: "center",
+                  gap: "1rem",
+                }}
+              >
+                <a
+                  href="https://wa.me/5581996995050?text=Olá! Gostaria de conhecer os programas do Instituto Verbus"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="btn"
-                  style={{ width: '100%', maxWidth: '400px' }}
+                  style={{ width: "100%", maxWidth: "400px" }}
                 >
                   Fale conosco no WhatsApp
                 </a>

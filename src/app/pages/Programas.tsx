@@ -26,7 +26,10 @@ export function Programas() {
       <section className="section" style={{ paddingTop: 0 }}>
         <div className="container">
           <div className="programa-detail">
-            <div className="cards-grid" style={{ marginBottom: "3rem" }}>
+            <div
+              className="cards-grid cards-grid-3"
+              style={{ marginBottom: "3rem" }}
+            >
               {/* Programa 1 - Atesteme */}
               <ScrollAnimation variant="fade-in-up" delay={0.1} duration={0.7}>
                 <div

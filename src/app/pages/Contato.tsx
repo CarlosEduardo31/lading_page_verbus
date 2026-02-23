@@ -1,11 +1,11 @@
-import { Phone, Mail, MapPin } from 'lucide-react';
-import { ScrollAnimation } from '../components/ScrollAnimation';
+import { Phone, Mail, MapPin } from "lucide-react";
+import { ScrollAnimation } from "../components/ScrollAnimation";
 
 export function Contato() {
   return (
     <div>
       {/* Hero Section */}
-      <section className="section" style={{ paddingTop: '4rem' }}>
+      <section className="section" style={{ paddingTop: "4rem" }}>
         <div className="container">
           <ScrollAnimation variant="fade-in">
             <h1 className="section-title">Entre em Contato</h1>
@@ -27,17 +27,21 @@ export function Contato() {
               <div className="contact-item">
                 <div>
                   <div className="contact-item-icon">
-                    <Phone size={40} style={{ color: 'var(--accent)' }} />
+                    <Phone size={40} style={{ color: "var(--accent)" }} />
                   </div>
                   <h3>WhatsApp</h3>
                   <p>(81) 99699-5050</p>
                 </div>
-                <a 
-                  href="https://wa.me/5581996995050" 
-                  target="_blank" 
+                <a
+                  href="https://wa.me/5581996995050"
+                  target="_blank"
                   rel="noopener noreferrer"
                   className="btn"
-                  style={{ marginTop: '1rem', display: 'inline-block', width: '100%' }}
+                  style={{
+                    marginTop: "1rem",
+                    display: "inline-block",
+                    width: "100%",
+                  }}
                 >
                   Enviar mensagem
                 </a>
@@ -49,17 +53,20 @@ export function Contato() {
               <div className="contact-item">
                 <div>
                   <div className="contact-item-icon">
-                    <Mail size={40} style={{ color: 'var(--accent)' }} />
+                    <Mail size={40} style={{ color: "var(--accent)" }} />
                   </div>
                   <h3>E-mail</h3>
-                  <a href="mailto:atendimento@institutoverbus.com" style={{ 
-                    wordBreak: 'break-word', 
-                    overflowWrap: 'break-word' 
-                  }}>
+                  <a
+                    href="mailto:atendimento@institutoverbus.com"
+                    style={{
+                      wordBreak: "break-word",
+                      overflowWrap: "break-word",
+                    }}
+                  >
                     atendimento@institutoverbus.com
                   </a>
                 </div>
-                <div style={{ marginTop: '1rem' }}></div>
+                <div style={{ marginTop: "1rem" }}></div>
               </div>
             </ScrollAnimation>
 
@@ -68,13 +75,13 @@ export function Contato() {
               <div className="contact-item">
                 <div>
                   <div className="contact-item-icon">
-                    <MapPin size={40} style={{ color: 'var(--accent)' }} />
+                    <MapPin size={40} style={{ color: "var(--accent)" }} />
                   </div>
                   <h3>Endereço</h3>
                   <p>Rua do Sossego, 706</p>
                   <p>Santo Amaro — Recife/PE</p>
                 </div>
-                <div style={{ marginTop: '1rem' }}></div>
+                <div style={{ marginTop: "1rem" }}></div>
               </div>
             </ScrollAnimation>
           </div>
@@ -82,7 +89,10 @@ export function Contato() {
       </section>
 
       {/* Mapa */}
-      <section className="section">
+      <section
+        className="section"
+        style={{ backgroundColor: "var(--bg-card)" }}
+      >
         <div className="container">
           <ScrollAnimation variant="fade-in">
             <h2 className="section-title">Nossa Localização</h2>
@@ -90,7 +100,7 @@ export function Contato() {
               Rua do Sossego, 706 — Santo Amaro — Recife/PE
             </p>
           </ScrollAnimation>
-          
+
           <ScrollAnimation variant="fade-in-up" delay={0.2} duration={0.8}>
             <div className="map-container">
               <iframe
@@ -102,11 +112,20 @@ export function Contato() {
               />
             </div>
 
-            <div style={{ textAlign: 'center', marginTop: '2rem' }}>
-              <p style={{ color: 'var(--text-secondary)', marginBottom: '1rem', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '0.5rem' }}>
+            <div style={{ textAlign: "center", marginTop: "2rem" }}>
+              <p
+                style={{
+                  color: "var(--text-secondary)",
+                  marginBottom: "1rem",
+                  display: "flex",
+                  alignItems: "center",
+                  justifyContent: "center",
+                  gap: "0.5rem",
+                }}
+              >
                 <MapPin size={20} /> Santo Amaro, Recife - PE
               </p>
-              <a 
+              <a
                 href="https://www.google.com/maps/search/Rua+do+Sossego+706+Santo+Amaro+Recife+PE"
                 target="_blank"
                 rel="noopener noreferrer"

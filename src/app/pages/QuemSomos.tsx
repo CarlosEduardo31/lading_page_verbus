@@ -12,6 +12,7 @@ import {
   Shield,
 } from "lucide-react";
 import { ScrollAnimation } from "../components/ScrollAnimation";
+import quemSomosImage from "../../assets/quemSomos/quemsomos.jpg";
 
 export function QuemSomos() {
   return (
@@ -79,7 +80,7 @@ export function QuemSomos() {
                 }}
               >
                 <img
-                  src="https://institutoverbus.com.br/wp-content/uploads/2020/06/team-meeting-full-of-happy-young-adults.jpg"
+                  src={quemSomosImage}
                   alt="Equipe Instituto Verbus em reunião"
                   style={{
                     width: "100%",
@@ -94,7 +95,7 @@ export function QuemSomos() {
       </section>
 
       {/* Nossa Equipe */}
-      <section
+      {/* <section
         className="section"
         style={{ backgroundColor: "var(--bg-card)" }}
       >
@@ -168,7 +169,7 @@ export function QuemSomos() {
               </div>
             </ScrollAnimation>
 
-            {/* Imagem da Equipe Multidisciplinar */}
+            Imagem da Equipe Multidisciplinar
             <ScrollAnimation variant="fade-in-up" delay={0.45} duration={0.8}>
               <div
                 style={{
@@ -181,10 +182,10 @@ export function QuemSomos() {
             </ScrollAnimation>
           </div>
         </div>
-      </section>
+      </section> */}
 
       {/* Nossa Missão e Visão */}
-      <section className="section">
+      {/* <section className="section">
         <div className="container">
           <div className="programa-detail">
             <ScrollAnimation variant="fade-in">
@@ -285,10 +286,10 @@ export function QuemSomos() {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
 
       {/* Nossos Serviços */}
-      <section
+      {/* <section
         className="section"
         style={{ backgroundColor: "var(--bg-card)" }}
       >
@@ -401,6 +402,138 @@ export function QuemSomos() {
                   Único de Segurança Pública (SUSP), garantindo conformidade
                   legal e técnica das soluções propostas.
                 </p>
+              </div>
+            </ScrollAnimation>
+          </div>
+        </div>
+      </section> */}
+
+      {/* Nossos Serviços */}
+      <section
+        className="section"
+        style={{ backgroundColor: "var(--bg-card)" }}
+      >
+        <div className="container">
+          <ScrollAnimation variant="fade-in">
+            <h2 className="section-title">Nossos Serviços</h2>
+            <p className="section-subtitle">
+              Atuamos em áreas estratégicas de educação e desenvolvimento
+              organizacional
+            </p>
+          </ScrollAnimation>
+
+          <div className="services-grid">
+            {/* Serviço 1 */}
+            <ScrollAnimation variant="fade-in-up" delay={0.1} duration={0.8}>
+              <div className="card service-card">
+                <div className="service-header">
+                  <Laptop
+                    size={36}
+                    style={{ color: "var(--accent)", flexShrink: 0 }}
+                  />
+                  {/* <div className="service-icon">
+                    <Laptop size={24} />
+                  </div> */}
+                  <div>
+                    <h3 className="service-title">
+                      Educação Digital e Redes de Ensino
+                    </h3>
+                    <p className="service-kicker">
+                      Implementação efetiva com alinhamento às diretrizes do MEC
+                    </p>
+                  </div>
+                </div>
+
+                <p className="service-text">
+                  Apoiamos educadores e redes de ensino na implementação efetiva
+                  da educação digital conforme diretrizes do Ministério da
+                  Educação (MEC), incluindo:
+                </p>
+
+                <ul className="service-list">
+                  <li>
+                    <strong>
+                      Política Nacional de Educação Digital (PNED):
+                    </strong>{" "}
+                    Assessoria para implementação das diretrizes nacionais de
+                    educação digital
+                  </li>
+                  <li>
+                    <strong>Base Nacional Comum Curricular (BNCC):</strong>{" "}
+                    Alinhamento de práticas pedagógicas com as competências e
+                    habilidades previstas
+                  </li>
+                  <li>
+                    <strong>BNCC Computacional:</strong> Integração do
+                    pensamento computacional e tecnologias digitais no currículo
+                    escolar
+                  </li>
+                  <li>
+                    Formação de professores para uso pedagógico de tecnologias
+                  </li>
+                  <li>Desenvolvimento de projetos de inovação educacional</li>
+                </ul>
+              </div>
+            </ScrollAnimation>
+
+            {/* Serviço 2 */}
+            <ScrollAnimation variant="fade-in-up" delay={0.2} duration={0.8}>
+              <div className="card service-card">
+                <div className="service-header">
+                  <Shield
+                    size={36}
+                    style={{ color: "var(--accent)", flexShrink: 0 }}
+                  />
+                  {/* <div className="service-icon">
+                    <Shield size={24} />
+                  </div> */}
+                  <div>
+                    <h3 className="service-title">
+                      Assessoria em Segurança Pública Municipal
+                    </h3>
+                    <p className="service-kicker">
+                      Diagnóstico, plano e implementação com base legal
+                    </p>
+                  </div>
+                </div>
+
+                <p className="service-text">
+                  Oferecemos assessoria técnica especializada para Secretarias
+                  de Segurança Pública e gestões municipais (Defesa Social) na
+                  construção de:
+                </p>
+
+                <ul className="service-list">
+                  <li>
+                    <strong>Política Municipal de Segurança:</strong> Elaboração
+                    de diretrizes estratégicas para segurança pública no
+                    município
+                  </li>
+                  <li>
+                    <strong>Planos Municipais de Segurança:</strong> Documentos
+                    técnicos completos com diagnóstico, estratégias e plano de
+                    ação
+                  </li>
+                  <li>
+                    <strong>Sistemas e Programas de Segurança Local:</strong>{" "}
+                    Desenvolvimento de programas integrados de prevenção à
+                    violência
+                  </li>
+                  <li>
+                    Capacitação de gestores e agentes de segurança pública
+                  </li>
+                  <li>Indicadores de monitoramento e avaliação</li>
+                </ul>
+
+                <div className="service-callout">
+                  <p>
+                    <strong>Base Legal:</strong> Todos os nossos serviços em
+                    segurança pública são fundamentados na{" "}
+                    <strong>Lei 13.675/2018</strong>, que instituiu o Sistema
+                    Único de Segurança Pública (SUSP), garantindo conformidade
+                    legal e técnica das soluções propostas.
+                  </p>
+                </div>
               </div>
             </ScrollAnimation>
           </div>

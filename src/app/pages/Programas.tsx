@@ -27,14 +27,20 @@ export function Programas() {
         <div className="container">
           <div className="programa-detail">
             <div
-              className="cards-grid cards-grid-3"
+              className="cards-grid cards-grid-1"
               style={{ marginBottom: "3rem" }}
             >
               {/* Programa 1 - Atesteme */}
               <ScrollAnimation variant="fade-in-up" delay={0.1} duration={0.7}>
                 <div
                   className="card"
-                  style={{ padding: 0, overflow: "hidden", height: "100%" }}
+                  style={{
+                    padding: 0,
+                    overflow: "hidden",
+                    height: "100%",
+                    display: "flex",
+                    flexDirection: "column",
+                  }}
                 >
                   <div
                     style={{
@@ -70,7 +76,14 @@ export function Programas() {
                       Educacional
                     </div>
                   </div>
-                  <div style={{ padding: "1.5rem" }}>
+                  <div
+                    style={{
+                      padding: "1.5rem",
+                      display: "flex",
+                      flexDirection: "column",
+                      flex: 1,
+                    }}
+                  >
                     <div
                       style={{
                         display: "flex",
@@ -95,6 +108,7 @@ export function Programas() {
                         color: "var(--text-secondary)",
                         lineHeight: "1.6",
                         marginBottom: "1.5rem",
+                        flex: 1,
                       }}
                     >
                       Plataforma gamificada de desenvolvimento de competências.
@@ -124,7 +138,13 @@ export function Programas() {
               <ScrollAnimation variant="fade-in-up" delay={0.2} duration={0.7}>
                 <div
                   className="card"
-                  style={{ padding: 0, overflow: "hidden", height: "100%" }}
+                  style={{
+                    padding: 0,
+                    overflow: "hidden",
+                    height: "100%",
+                    display: "flex",
+                    flexDirection: "column",
+                  }}
                 >
                   <div
                     style={{
@@ -160,7 +180,14 @@ export function Programas() {
                       Educacional
                     </div>
                   </div>
-                  <div style={{ padding: "1.5rem" }}>
+                  <div
+                    style={{
+                      padding: "1.5rem",
+                      display: "flex",
+                      flexDirection: "column",
+                      flex: 1,
+                    }}
+                  >
                     <div
                       style={{
                         display: "flex",
@@ -185,6 +212,7 @@ export function Programas() {
                         color: "var(--text-secondary)",
                         lineHeight: "1.6",
                         marginBottom: "1.5rem",
+                        flex: 1,
                       }}
                     >
                       Ferramenta completa de simulados e gestão de desempenho
@@ -214,7 +242,13 @@ export function Programas() {
               <ScrollAnimation variant="fade-in-up" delay={0.3} duration={0.7}>
                 <div
                   className="card"
-                  style={{ padding: 0, overflow: "hidden", height: "100%" }}
+                  style={{
+                    padding: 0,
+                    overflow: "hidden",
+                    height: "100%",
+                    display: "flex",
+                    flexDirection: "column",
+                  }}
                 >
                   <div
                     style={{
@@ -250,7 +284,14 @@ export function Programas() {
                       Segurança Pública
                     </div>
                   </div>
-                  <div style={{ padding: "1.5rem" }}>
+                  <div
+                    style={{
+                      padding: "1.5rem",
+                      display: "flex",
+                      flexDirection: "column",
+                      flex: 1,
+                    }}
+                  >
                     <div
                       style={{
                         display: "flex",
@@ -275,6 +316,7 @@ export function Programas() {
                         color: "var(--text-secondary)",
                         lineHeight: "1.6",
                         marginBottom: "1.5rem",
+                        flex: 1,
                       }}
                     >
                       Assessoria técnica especializada em Segurança Pública com

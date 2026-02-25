@@ -61,10 +61,7 @@ export function Palestras() {
               </h2>
             </ScrollAnimation>
 
-            <div
-              className="cards-grid cards-grid cards-grid-3"
-              style={{ marginBottom: "4rem" }}
-            >
+            <div className="cards-grid" style={{ marginBottom: "4rem" }}>
               {/* Palestra 1 - Educadores Inspirados */}
               <ScrollAnimation variant="fade-in-up" delay={0.15} duration={0.7}>
                 <div
@@ -125,7 +122,7 @@ export function Palestras() {
                         color: "var(--text-primary)",
                       }}
                     >
-                      Educadores Inspirados
+                      Educadores inspirados, resultados surpreendentes!
                     </h3>
                     <p
                       style={{
@@ -211,7 +208,7 @@ export function Palestras() {
                         color: "var(--text-primary)",
                       }}
                     >
-                      Competências Essenciais
+                      Competências essenciais ao Professor do Século XXI
                     </h3>
                     <p
                       style={{
@@ -298,7 +295,7 @@ export function Palestras() {
                         color: "var(--text-primary)",
                       }}
                     >
-                      Melhores Práticas de Gestão, Docência e Avaliação
+                      As melhores práticas de gestão, docência e avaliação
                     </h3>
                     <p
                       style={{
@@ -349,10 +346,7 @@ export function Palestras() {
               </h2>
             </ScrollAnimation>
 
-            <div
-              className="cards-grid cards-grid cards-grid-3"
-              style={{ marginBottom: "3rem" }}
-            >
+            <div className="cards-grid" style={{ marginBottom: "3rem" }}>
               {/* Palestra 4 - Excelência no Atendimento */}
               <ScrollAnimation variant="fade-in-up" delay={0.15} duration={0.7}>
                 <div
@@ -423,9 +417,13 @@ export function Palestras() {
                         flex: 1,
                       }}
                     >
-                      Esta palestra mostra o atendimento como o principal valor
-                      de uma empresa. Ensina a transformar um consumidor em
-                      cliente fã da marca.
+                      Esta palestra traça os diferentes perfis de clientes a
+                      serem identificados e tratados adequadamente. Aponta os
+                      comportamentos que o vendedor ou atendente deve evitar e
+                      esclarece mitos e verdades sobre atendimento. Ensina como
+                      transformar um consumidor em cliente fã da marca e defende
+                      a interdependência entre atendimento, relacionamento e
+                      vendas.
                     </p>
                     {/* <Link
                       to="/palestras/excelencia-atendimento"

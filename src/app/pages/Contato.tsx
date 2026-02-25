@@ -129,7 +129,7 @@ export function Contato() {
                 href="https://www.google.com/maps/search/Rua+do+Sossego+706+Santo+Amaro+Recife+PE"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="btn btn-outline"
+                className="btn"
               >
                 Abrir no Google Maps
               </a>

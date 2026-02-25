@@ -8,10 +8,10 @@ export function Contato() {
       <section className="section" style={{ paddingTop: "4rem" }}>
         <div className="container">
           <ScrollAnimation variant="fade-in">
-            <h1 className="section-title">Entre em Contato</h1>
+            <h1 className="section-title color-white ">Entre em Contato</h1>
           </ScrollAnimation>
           <ScrollAnimation variant="fade-in" delay={0.2}>
-            <p className="section-subtitle">
+            <p className="section-subtitle color-white">
               Estamos prontos para atender você. Entre em contato conosco!
             </p>
           </ScrollAnimation>

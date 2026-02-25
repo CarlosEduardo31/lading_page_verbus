@@ -260,7 +260,7 @@ export function Home() {
       <section className="section" id="servicos">
         <div className="container">
           <ScrollAnimation variant="fade-in">
-            <h2 className="section-title">Nossos Serviços</h2>
+            <h2 className="section-title color-white ">Nossos Serviços</h2>
             <p className="section-subtitle">
               Conheça nossas especializações na área pedagógica
             </p>
@@ -394,7 +394,7 @@ export function Home() {
       >
         <div className="container">
           <ScrollAnimation variant="fade-in">
-            <h2 className="section-title">Instituto Verbus</h2>
+            <h2 className="section-title color-white ">Instituto Verbus</h2>
           </ScrollAnimation>
           <div
             style={{

@@ -18,10 +18,10 @@ export function Workshops() {
       <section className="section" style={{ paddingTop: "4rem" }}>
         <div className="container">
           <ScrollAnimation variant="fade-in">
-            <h1 className="section-title">Workshops</h1>
+            <h1 className="section-title color-white ">Workshops</h1>
           </ScrollAnimation>
           <ScrollAnimation variant="fade-in" delay={0.2}>
-            <p className="section-subtitle">
+            <p className="section-subtitle color-white">
               Workshops práticos para desenvolvimento de habilidades específicas
             </p>
           </ScrollAnimation>

@@ -8,7 +8,10 @@ export function ExcelenciaAtendimento() {
       {/* Hero Section (igual Cursos: sem badge aqui em cima) */}
       <section className="section" style={{ paddingTop: "4rem" }}>
         <div className="container">
-          <h1 className="section-title" style={{ marginTop: "0.5rem" }}>
+          <h1
+            className="section-title color-white "
+            style={{ marginTop: "0.5rem" }}
+          >
             Excelência no Atendimento para Conquistar Clientes
           </h1>
           <p className="section-subtitle">

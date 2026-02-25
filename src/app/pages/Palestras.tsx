@@ -23,10 +23,10 @@ export function Palestras() {
       <section className="section" style={{ paddingTop: "4rem" }}>
         <div className="container">
           <ScrollAnimation variant="fade-in">
-            <h1 className="section-title">Palestras</h1>
+            <h1 className="section-title color-white">Palestras</h1>
           </ScrollAnimation>
           <ScrollAnimation variant="fade-in" delay={0.2}>
-            <p className="section-subtitle">
+            <p className="section-subtitle color-white">
               Palestras educacionais e corporativas ministradas por
               especialistas
             </p>

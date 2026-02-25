@@ -12,10 +12,10 @@ export function Programas() {
       <section className="section" style={{ paddingTop: "4rem" }}>
         <div className="container">
           <ScrollAnimation variant="fade-in">
-            <h1 className="section-title">Programas</h1>
+            <h1 className="section-title color-white">Programas</h1>
           </ScrollAnimation>
           <ScrollAnimation variant="fade-in" delay={0.2}>
-            <p className="section-subtitle">
+            <p className="section-subtitle color-white">
               Soluções completas e inovadoras para educação e segurança pública
             </p>
           </ScrollAnimation>

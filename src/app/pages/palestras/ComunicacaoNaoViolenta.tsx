@@ -15,7 +15,10 @@ export function ComunicacaoNaoViolenta() {
       <section className="section" style={{ paddingTop: "4rem" }}>
         <div className="container">
           <ScrollAnimation variant="fade-in">
-            <h1 className="section-title" style={{ marginTop: "0.5rem" }}>
+            <h1
+              className="section-title color-white "
+              style={{ marginTop: "0.5rem" }}
+            >
               Comunicação Não Violenta
             </h1>
           </ScrollAnimation>

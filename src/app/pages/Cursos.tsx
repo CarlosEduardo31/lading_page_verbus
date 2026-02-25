@@ -15,10 +15,10 @@ export function Cursos() {
       <section className="section" style={{ paddingTop: "4rem" }}>
         <div className="container">
           <ScrollAnimation variant="fade-in">
-            <h1 className="section-title">Cursos</h1>
+            <h1 className="section-title color-white ">Cursos</h1>
           </ScrollAnimation>
           <ScrollAnimation variant="fade-in" delay={0.2}>
-            <p className="section-subtitle">
+            <p className="section-subtitle color-white">
               Cursos presenciais de excelência para desenvolvimento profissional
             </p>
           </ScrollAnimation>

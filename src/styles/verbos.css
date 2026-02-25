@@ -1,8 +1,8 @@
 /* Paleta de Cores - Instituto Verbus */
 :root {
   --bg-body: #e1e9f2;
-  --bg-body-gradient: linear-gradient(135deg, #e1e9f2 0%, #d4dde8 100%);
-  /* --bg-body-gradient: linear-gradient(90deg, #9bf8f4, #6f7bf7); */
+  /* --bg-body-gradient: linear-gradient(135deg, #e1e9f2 0%, #d4dde8 100%); */
+  --bg-body-gradient: linear-gradient(135deg, #60a5fa 0%, #3b82f6 100%);
   /* --bg-body-gradient: linear-gradient(90deg, #95ecb0, #93cbf1); */
   --bg-card: #f5f8fb;
   --bg-card-gradient: linear-gradient(135deg, #ffffff 0%, #edf2f7 100%);
@@ -418,6 +418,10 @@ section {
   max-width: 700px;
   margin-left: auto;
   margin-right: auto;
+}
+
+.color-white {
+  color: #ffffff;
 }
 
 /* Cards Grid */

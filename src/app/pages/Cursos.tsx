@@ -7,6 +7,7 @@ import {
   MapPin,
 } from "lucide-react";
 import { ScrollAnimation } from "../components/ScrollAnimation";
+import cursoImage from "@/assets/cursos/atendimento-vendas.jpg";
 
 export function Cursos() {
   return (
@@ -51,7 +52,7 @@ export function Cursos() {
                   }}
                 >
                   <img
-                    src="https://images.unsplash.com/photo-1758270705087-76e81a5117bd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxpbnNwaXJlZCUyMHRlYWNoZXIlMjBjbGFzc3Jvb20lMjBlZHVjYXRpb258ZW58MXx8fHwxNzcwODk3OTk1fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
+                    src={cursoImage}
                     alt="Curso de Atendimento e Vendas"
                     style={{
                       width: "100%",

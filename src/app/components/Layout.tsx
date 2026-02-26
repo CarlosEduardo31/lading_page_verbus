@@ -12,6 +12,7 @@ import {
 import { ScrollToTop } from "./ScrollToTop";
 import { WhatsAppButton } from "./WhatsAppButton";
 import { ImageWithFallback } from "./figma/ImageWithFallback";
+import logoImage from "@/assets/logo/logo_verbus.png";
 
 export function Layout() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -81,8 +82,8 @@ export function Layout() {
         <nav className="nav-container">
           <Link to="/" className="logo" onClick={closeMenu}>
             <ImageWithFallback
-              src="https://institutoverbus.com.br/wp-content/uploads/2020/06/verbus-site.png"
-              alt="Instituto Verbus"
+              src={logoImage}
+              alt="Logo do Instituto Verbus"
               style={{
                 height: "60px",
                 width: "auto",
@@ -166,8 +167,8 @@ export function Layout() {
           <div className="footer-content">
             <div className="footer-section">
               <ImageWithFallback
-                src="https://institutoverbus.com.br/wp-content/uploads/2020/06/verbus-site.png"
-                alt="Instituto Verbus"
+                src={logoImage}
+                alt="Logo do Instituto Verbus"
                 style={{
                   maxWidth: "180px",
                   height: "auto",

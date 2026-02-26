@@ -12,9 +12,10 @@ import {
   Youtube,
 } from "lucide-react";
 import { ScrollAnimation } from "../components/ScrollAnimation";
-import prosaebImage from "../../assets/hero/PROSAEB.jpeg";
-import atestemeImage from "../../assets/hero/Atesteme.png";
-import imgMunicipio from "../../assets/hero/municipio_mais_seguro.png";
+import prosaebImage from "@/assets/hero/PROSAEB.jpeg";
+import atestemeImage from "@/assets/hero/Atesteme.png";
+import imgMunicipio from "@/assets/hero/municipio_mais_seguro.png";
+import equipeVerbusImage from "@/assets/home/instituto-verbus-equipe.jpg";
 import "swiper/css";
 import "swiper/css/navigation";
 import "swiper/css/pagination";
@@ -261,7 +262,7 @@ export function Home() {
         <div className="container">
           <ScrollAnimation variant="fade-in">
             <h2 className="section-title color-white ">Nossos Serviços</h2>
-            <p className="section-subtitle">
+            <p className="section-subtitle color-white">
               Conheça nossas especializações na área pedagógica
             </p>
           </ScrollAnimation>
@@ -394,7 +395,7 @@ export function Home() {
       >
         <div className="container">
           <ScrollAnimation variant="fade-in">
-            <h2 className="section-title color-white ">Instituto Verbus</h2>
+            <h2 className="section-title">Instituto Verbus</h2>
           </ScrollAnimation>
           <div
             style={{
@@ -461,7 +462,7 @@ export function Home() {
                 }}
               >
                 <img
-                  src="https://institutoverbus.com.br/wp-content/uploads/2020/06/three-students-working-flatlay.jpg"
+                  src={equipeVerbusImage}
                   alt="Equipe Instituto Verbus"
                   style={{
                     width: "100%",

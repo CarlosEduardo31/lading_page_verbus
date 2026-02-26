@@ -544,7 +544,7 @@ export function QuemSomos() {
       <section className="section">
         <div className="container">
           <ScrollAnimation variant="fade-in">
-            <h2 className="section-title">
+            <h2 className="section-title color-white">
               Por que escolher o Instituto Verbus?
             </h2>
           </ScrollAnimation>

@@ -65,8 +65,8 @@ export function Home() {
                         className="hero-description"
                         style={{ textAlign: "left" }}
                       >
-                        Desenvolva competências através de missões gamificadas,
-                        acumule conquistas e suba de nível na sua jornada.
+                        Plataforma de inclusão e educação digital. Avaliamos,
+                        desenvolvemos e certificamos suas competências digitais.
                       </p>
                       <div style={{ textAlign: "left" }}>
                         <a
@@ -139,8 +139,9 @@ export function Home() {
                         className="hero-description"
                         style={{ textAlign: "left" }}
                       >
-                        A ferramenta completa de simulados e gestão de
-                        desempenho escolar.
+                        Formação e qualificação para as Avaliações do SAEB. Uma
+                        iniciativa transformadora para sua rede municipal de
+                        ensino.
                       </p>
                       <div style={{ textAlign: "left" }}>
                         <a
@@ -213,8 +214,8 @@ export function Home() {
                         className="hero-description"
                         style={{ textAlign: "left" }}
                       >
-                        Assessoria técnica em Segurança Pública com base na Lei
-                        13.675/2018
+                        Uma oportunidade estratégica para municípios
+                        estruturarem políticas públicas de segurança.
                       </p>
                       <div style={{ textAlign: "left" }}>
                         <a

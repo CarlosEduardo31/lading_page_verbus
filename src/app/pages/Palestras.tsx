@@ -112,7 +112,7 @@ export function Palestras() {
                       padding: "1.5rem",
                       display: "flex",
                       flexDirection: "column",
-                      height: "100%",
+                      flex: 1,
                     }}
                   >
                     <h3
@@ -120,6 +120,9 @@ export function Palestras() {
                         fontSize: "1.5rem",
                         marginBottom: "1rem",
                         color: "var(--text-primary)",
+                        minHeight: "3.6rem",
+                        display: "flex",
+                        alignItems: "flex-start",
                       }}
                     >
                       Educadores inspirados, resultados surpreendentes!
@@ -198,7 +201,7 @@ export function Palestras() {
                       padding: "1.5rem",
                       display: "flex",
                       flexDirection: "column",
-                      height: "100%",
+                      flex: 1,
                     }}
                   >
                     <h3
@@ -206,6 +209,9 @@ export function Palestras() {
                         fontSize: "1.5rem",
                         marginBottom: "1rem",
                         color: "var(--text-primary)",
+                        minHeight: "3.6rem",
+                        display: "flex",
+                        alignItems: "center",
                       }}
                     >
                       Competências essenciais ao Professor do Século XXI
@@ -285,7 +291,7 @@ export function Palestras() {
                       padding: "1.5rem",
                       display: "flex",
                       flexDirection: "column",
-                      height: "100%",
+                      flex: 1,
                     }}
                   >
                     <h3
@@ -293,6 +299,9 @@ export function Palestras() {
                         fontSize: "1.5rem",
                         marginBottom: "1rem",
                         color: "var(--text-primary)",
+                        minHeight: "3.6rem",
+                        display: "flex",
+                        alignItems: "center",
                       }}
                     >
                       As melhores práticas de gestão, docência e avaliação
@@ -397,7 +406,7 @@ export function Palestras() {
                       padding: "1.5rem",
                       display: "flex",
                       flexDirection: "column",
-                      height: "100%",
+                      flex: 1,
                     }}
                   >
                     <h3
@@ -405,6 +414,9 @@ export function Palestras() {
                         fontSize: "1.5rem",
                         marginBottom: "1rem",
                         color: "var(--text-primary)",
+                        minHeight: "3.6rem",
+                        display: "flex",
+                        alignItems: "center",
                       }}
                     >
                       Excelência no Atendimento para Conquistar Clientes
@@ -417,13 +429,9 @@ export function Palestras() {
                         flex: 1,
                       }}
                     >
-                      Esta palestra traça os diferentes perfis de clientes a
-                      serem identificados e tratados adequadamente. Aponta os
-                      comportamentos que o vendedor ou atendente deve evitar e
-                      esclarece mitos e verdades sobre atendimento. Ensina como
-                      transformar um consumidor em cliente fã da marca e defende
-                      a interdependência entre atendimento, relacionamento e
-                      vendas.
+                      Esta palestra mostra o atendimento como o principal valor
+                      de uma empresa. Ensina a transformar um consumidor em
+                      cliente fã da marca.
                     </p>
                     {/* <Link
                       to="/palestras/excelencia-atendimento"
@@ -486,7 +494,7 @@ export function Palestras() {
                       padding: "1.5rem",
                       display: "flex",
                       flexDirection: "column",
-                      height: "100%",
+                      flex: 1,
                     }}
                   >
                     <h3
@@ -494,6 +502,9 @@ export function Palestras() {
                         fontSize: "1.5rem",
                         marginBottom: "1rem",
                         color: "var(--text-primary)",
+                        minHeight: "3.6rem",
+                        display: "flex",
+                        alignItems: "center",
                       }}
                     >
                       Plano Municipal de Segurança Pública nos Municípios:
@@ -509,9 +520,7 @@ export function Palestras() {
                     >
                       Esta palestra orienta gestores e técnicos na elaboração e
                       implementação de planos de segurança efetivos, com base na
-                      Lei 13.675/2018 (SUSP). É essencial para municípios que
-                      buscam estruturar suas políticas públicas de forma
-                      integrada e eficaz.
+                      Lei 13.675/2018 (SUSP).
                     </p>
                     {/* <Link
                       to="/palestras/plano-municipal"
@@ -574,7 +583,7 @@ export function Palestras() {
                       padding: "1.5rem",
                       display: "flex",
                       flexDirection: "column",
-                      height: "100%",
+                      flex: 1,
                     }}
                   >
                     <h3
@@ -582,6 +591,9 @@ export function Palestras() {
                         fontSize: "1.5rem",
                         marginBottom: "1rem",
                         color: "var(--text-primary)",
+                        minHeight: "3.6rem",
+                        display: "flex",
+                        alignItems: "center",
                       }}
                     >
                       Comunicação Não Violenta

@@ -416,10 +416,10 @@ export function QuemSomos() {
         <div className="container">
           <ScrollAnimation variant="fade-in">
             <h2 className="section-title">Nossos Serviços</h2>
-            <p className="section-subtitle">
+            {/* <p className="section-subtitle">
               Atuamos em áreas estratégicas de educação e desenvolvimento
               organizacional
-            </p>
+            </p> */}
           </ScrollAnimation>
 
           <div className="services-grid">
@@ -541,7 +541,7 @@ export function QuemSomos() {
       </section>
 
       {/* Por que escolher o Instituto Verbus */}
-      <section className="section">
+      {/* <section className="section">
         <div className="container">
           <ScrollAnimation variant="fade-in">
             <h2 className="section-title color-white">
@@ -665,8 +665,8 @@ export function QuemSomos() {
             </ScrollAnimation>
           </div>
         </div>
-      </section>
-
+      </section> */}
+      <div style={{ padding: "3rem 0" }}></div>
       {/* CTA Final */}
       <section
         className="section"

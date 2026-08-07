@@ -111,11 +111,8 @@ export function Programas() {
                         flex: 1,
                       }}
                     >
-                      Plataforma gamificada de desenvolvimento de competências.
-                      Os estudantes realizam missões, acumulam conquistas e
-                      sobem de nível enquanto desenvolvem habilidades essenciais
-                      para o século XXI através de uma experiência envolvente e
-                      motivadora.
+                      Plataforma de Inclusão e Educação Digital Avaliamos,
+                      desenvolvemos e certificamos suas competências digitais.
                     </p>
                     <a
                       href="https://atesteme.com/"
@@ -215,11 +212,9 @@ export function Programas() {
                         flex: 1,
                       }}
                     >
-                      Ferramenta completa de simulados e gestão de desempenho
-                      escolar. Oferece avaliações diagnósticas alinhadas às
-                      matrizes de referência, análise detalhada de resultados e
-                      relatórios gerenciais para apoiar a tomada de decisão
-                      pedagógica baseada em dados.
+                      Programa de Formação e Qualificação para as Avaliações do
+                      SAEB. Uma iniciativa transformadora para sua rede
+                      municipal de ensino.
                     </p>
                     <a
                       href="https://prosaeb.com/"
@@ -319,11 +314,8 @@ export function Programas() {
                         flex: 1,
                       }}
                     >
-                      Assessoria técnica especializada em Segurança Pública com
-                      base na Lei 13.675/2018 (SUSP). Apoiamos municípios na
-                      elaboração, implementação e monitoramento de políticas
-                      públicas de segurança integradas, efetivas e alinhadas às
-                      melhores práticas nacionais.
+                      Programa representa uma oportunidade estratégica para
+                      municípios estruturarem políticas públicas de segurança.
                     </p>
                     <a
                       href="https://institutoverbus.com.br/programas/maisseguranca"
